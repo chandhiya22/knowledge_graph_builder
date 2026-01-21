@@ -1,0 +1,19 @@
+# Core NLP
+spacy
+nltk
+
+# Document Parsing
+PyPDF2
+python-docx
+
+# Knowledge Graph (future)
+neo4j
+networkx
+
+# LLM & RAG (future)
+transformers
+sentence-transformers
+openai
+
+# Utilities
+tqdm
